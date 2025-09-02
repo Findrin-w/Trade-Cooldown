@@ -7,8 +7,18 @@ The purpose of this addon is to protect players from scammers who use macros to 
 Stay safe, and trade smart!
 
 -------
-[![Youtube Demo](https://www.youtube.com/watch?v=FzFxJeVukZI)](https://www.youtube.com/watch?v=FzFxJeVukZI)
--------
+## Demo :
+You can see the trade button entering 3 seconds cooldown every time a change occurs.
+
+[![Demo](https://i.imgur.com/Ld6bqeK.gif)](https://youtu.be/FzFxJeVukZI)
+
+-----
+# Installation :
+- 1 - [Download The Files](https://github.com/Findrin-w/Trade-Cooldown/archive/refs/heads/main.zip).
+- 2 - Extract the downloaded files.
+- 3 - Rename `Trade-Cooldown-main` to `Trade-Cooldown`.
+- 4 - Simply copy the folder into your AddOns directory, and you’re ready to go.
+
 
 
 
