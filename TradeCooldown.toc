@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: Safe Trade Cooldown
+## Notes: Adds a cooldown when the trade window changes, preventing instant confirmation.
+## Author: Findrin
+## Version: 1.0
+
+TradeCooldown.lua
